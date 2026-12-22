@@ -73,8 +73,34 @@ Write a C program to read A values and check whether A is positive number or not
 6.End the program.
 
 # PROGRAM:
+```c
+#include <stdio.h>
+
+int main()
+{
+    int A;
+
+    printf("Enter the value of A: ");
+    scanf("%d", &A);
+
+    if (A > 0)
+    {
+        printf("%d is a positive number\n", A);
+    }
+    else
+    {
+        printf("%d is not a positive number\n", A);
+    }
+
+    return 0;
+}
+```
 
 # OUTPUT:
+```
+Enter the value of A: 5
+5 is a positive number
+```
 
 
 
