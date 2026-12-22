@@ -10,6 +10,7 @@ Write a C program to read 3 characters one by one and print the characters in a 
 4.	End the program.
 
 ## PROGRAM:
+```c
 #include <stdio.h>
 
 int main()
@@ -29,15 +30,17 @@ int main()
 
     return 0;
 }
+```
+
 
 
 ## OUTPUT:
+```
 Enter first character: A
 Enter second character: B
 Enter third character: C
 Characters in reverse order: C B A
-
-
+```
 
 
 
