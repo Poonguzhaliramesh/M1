@@ -191,10 +191,35 @@ Write a C program to check whether the input value is equal to 1 using simple if
 6.	End the program.
 
 ## PROGRAM:
+```c
+#include <stdio.h>
+
+int main()
+{
+    int n;
+
+    printf("Enter a value: ");
+    scanf("%d", &n);
+
+    if (n == 1)
+    {
+        printf("The input value is equal to 1\n");
+    }
+
+    if (n != 1)
+    {
+        printf("The input value is not equal to 1\n");
+    }
+
+    return 0;
+}
+```
 
 ## OUTPUT:
-
-
+```
+Enter a value: 1
+The input value is equal to 1
+```
 
 
 
